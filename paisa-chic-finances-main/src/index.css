@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Softer dark background - more relaxing */
+    --background: 220 15% 12%;
+    --foreground: 210 40% 98%;
+
+    /* Warmer glass card effect */
+    --card: 220 12% 18%;
+    --card-foreground: 210 40% 98%;
+    --card-glass: 220 12% 18% / 0.4;
+
+    --popover: 230 25% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Vibrant purple primary */
+    --primary: 262 43% 70%;
+    --primary-foreground: 210 40% 98%;
+    --primary-glow: 262 83% 68%;
+
+    /* Teal accent */
+    --secondary: 174 62% 47%;
+    --secondary-foreground: 210 40% 98%;
+    --secondary-glow: 174 62% 57%;
+
+    /* Muted softer tones */
+    --muted: 220 15% 25%;
+    --muted-foreground: 215 20% 70%;
+
+    /* Pink accent */
+    --accent: 330 65% 60%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Success green */
+    --success: 142 76% 36%;
+    --success-foreground: 210 40% 98%;
+
+    /* Glass borders - softer */
+    --border: 220 15% 30% / 0.3;
+    --input: 220 15% 30% / 0.5;
+    --ring: 262 83% 58%;
+
+    --radius: 1rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(262 83% 58%), hsl(174 62% 47%));
+    --gradient-card: linear-gradient(135deg, hsl(230 25% 12% / 0.6), hsl(230 25% 15% / 0.4));
+    --gradient-glow: radial-gradient(circle at 50% 0%, hsl(262 83% 58% / 0.15), transparent 70%);
+
+    /* Shadows and effects */
+    --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    --shadow-glow: 0 0 40px hsl(262 83% 58% / 0.3);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
